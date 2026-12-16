@@ -1,5 +1,5 @@
-<img width="540" height="270" alt="5282" src="https://github.com/user-attachments/assets/ab8361be-ec91-4b1c-8365-2bfb5069584a" />
+<img width="540" height="400" alt="5303" src="https://github.com/user-attachments/assets/f35e7c85-9e69-46e9-8977-2384ad40d66b" />
 
 Worst communicator of all time.
 
-Nowhere, yet, probably damn near everywhere.
+Nowhere, yet, probably everywhere...
