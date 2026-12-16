@@ -2,4 +2,4 @@
 
 Worst communicator of all time.
 
-Nowhere, yet, probably everywhere.
+Nowhere, yet, probably damn near everywhere.
