@@ -6,4 +6,4 @@
 
 > Nowhere, yet, probably everywhere...
 
->IWC/C (int with care / caution) I am very intimidated by new people.
+>IWC/C (int with care / caution) I am very intimidated by new people and get anxious.
