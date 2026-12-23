@@ -4,7 +4,7 @@
 
 ---
 
-> <font color="red">  Worst communicator of all time. </font>
+> Worst communicator of all time.
 >
 > Nowhere, yet, probably everywhere...
 >
