@@ -13,11 +13,9 @@
 
 |   |  |   |
 |  :---  |    :----:   |          ---: |
-| Header      | Title       | <img width="500" height="275" alt="5302" src="https://github.com/user-attachments/assets/848c613d-36fc-4b4d-b665-356778c31279" />
-   |
-| Paragraph   | Text        | And more      |
+|    |    | <img width="500" height="275" alt="5302" src="https://github.com/user-attachments/assets/848c613d-36fc-4b4d-b665-356778c31279" />
+   
 
 
 
-<img width="500" height="275" alt="5302" src="https://github.com/user-attachments/assets/848c613d-36fc-4b4d-b665-356778c31279" />
 
